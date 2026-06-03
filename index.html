@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação JS</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="loginPage">
+
+    <div class="login-card">
+
+        <h1>Bem-vindo</h1>
+
+        <form id="loginForm">
+
+            <label>E-mail</label>
+            <input
+                type="text"
+                id="email"
+                placeholder="admin"
+                required
+            >
+
+            <label>Senha</label>
+            <input
+                type="password"
+                id="senha"
+                placeholder="admin"
+                required
+            >
+
+            <button type="submit">
+                Entrar
+            </button>
+           
+            <p class="cadastro-link">
+                Não possui conta?
+                <a href="cadastro.html">Cadastre-se</a>
+            </p>
+
+        </form>
+
+    </div>
+
+</section>
+
+<section
+    id="dashboard"
+    style="display:none;"
+>
+
+    <header>
+
+        <h1>Dashboard</h1>
+
+        <p>
+            Cards carregados pelo JSON
+        </p>
+
+    </header>
+
+    <main>
+
+        <div
+        id="containerCards"
+        class="cards-container">
+    </div>
+    
+    <button
+        id="btnAdicionar"
+        class="btn-adicionar"
+    >
+        Adicionar Card
+    </button>
+
+        <div
+            id="containerCards"
+            class="cards-container">
+        </div>
+
+    </main>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

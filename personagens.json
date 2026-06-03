@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "nome": "Senna",
+        "imagem": "img/senna.webp",
+        "descricao": "lendário piloto brasileiro tricampeão mundial e vencedor de 41 corridas de Fórmula 1."
+    },
+    {
+        "id": 2,
+        "nome": "Messi",
+        "imagem": "img/messi.webp",
+        "descricao": "craque argentino campeão mundial, 8x melhor do mundo e um dos maiores jogadores da história."
+    },
+    {
+        "id": 3,
+        "nome": "Max Verstappen",
+        "imagem": "img/max.webp",
+        "descricao": "Piloto holandês tetracampeão mundial e vencedor de 71 corridas de Fórmula 1."
+    }
+]
